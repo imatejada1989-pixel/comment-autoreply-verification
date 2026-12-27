@@ -1,0 +1,35 @@
+test_checker_passes_on_project (test_autoreply.CheckerTests.test_checker_passes_on_project) ... ok
+test_mutation_changed_workflow_fails (test_autoreply.CheckerTests.test_mutation_changed_workflow_fails) ... ok
+test_mutation_complaint_routed_to_thanks_fails (test_autoreply.CheckerTests.test_mutation_complaint_routed_to_thanks_fails) ... ok
+test_mutation_draft_send_fails (test_autoreply.CheckerTests.test_mutation_draft_send_fails) ... ok
+test_mutation_price_in_template_fails (test_autoreply.CheckerTests.test_mutation_price_in_template_fails) ... ok
+test_mutation_real_location_id_fails (test_autoreply.CheckerTests.test_mutation_real_location_id_fails) ... ok
+test_case_insensitive (test_autoreply.ClassifierTests.test_case_insensitive) ... ok
+test_positive (test_autoreply.ClassifierTests.test_positive) ... ok
+test_priority_complaint_beats_positive (test_autoreply.ClassifierTests.test_priority_complaint_beats_positive) ... ok
+test_priority_dietary_beats_question (test_autoreply.ClassifierTests.test_priority_dietary_beats_question) ... ok
+test_unknown_is_none (test_autoreply.ClassifierTests.test_unknown_is_none) ... ok
+test_comment_and_dm_use_their_channel_templates (test_autoreply.SimulatorTests.test_comment_and_dm_use_their_channel_templates) ... ok
+test_complaint_never_gets_positive_template (test_autoreply.SimulatorTests.test_complaint_never_gets_positive_template) ... ok
+test_deterministic (test_autoreply.SimulatorTests.test_deterministic) ... ok
+test_draft_sends_nothing (test_autoreply.SimulatorTests.test_draft_sends_nothing) ... ok
+test_duplicate_delivery_skipped (test_autoreply.SimulatorTests.test_duplicate_delivery_skipped) ... ok
+test_every_escalation_has_task (test_autoreply.SimulatorTests.test_every_escalation_has_task) ... ok
+test_invalid_mode_rejected (test_autoreply.SimulatorTests.test_invalid_mode_rejected) ... ok
+test_own_page_comment_skipped (test_autoreply.SimulatorTests.test_own_page_comment_skipped) ... ok
+test_own_page_detected_with_at_sign_and_case (test_autoreply.SimulatorTests.test_own_page_detected_with_at_sign_and_case) ... ok
+test_published_sends_at_most_once (test_autoreply.SimulatorTests.test_published_sends_at_most_once) ... ok
+test_recorded_outputs_match (test_autoreply.SimulatorTests.test_recorded_outputs_match) ... ok
+test_second_level_comment_skipped (test_autoreply.SimulatorTests.test_second_level_comment_skipped) ... ok
+test_no_client_names (test_no_side_effects.NoSideEffectsTests.test_no_client_names) ... ok
+test_no_emails (test_no_side_effects.NoSideEffectsTests.test_no_emails) ... ok
+test_no_local_absolute_paths (test_no_side_effects.NoSideEffectsTests.test_no_local_absolute_paths) ... ok
+test_no_phone_numbers (test_no_side_effects.NoSideEffectsTests.test_no_phone_numbers) ... ok
+test_no_raw_snapshots (test_no_side_effects.NoSideEffectsTests.test_no_raw_snapshots) ... ok
+test_no_secrets (test_no_side_effects.NoSideEffectsTests.test_no_secrets) ... ok
+test_python_modules_make_no_network_calls (test_no_side_effects.NoSideEffectsTests.test_python_modules_make_no_network_calls) ... ok
+
+----------------------------------------------------------------------
+Ran 30 tests in 0.184s
+
+OK

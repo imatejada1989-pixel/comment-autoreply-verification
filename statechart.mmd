@@ -1,0 +1,25 @@
+stateDiagram-v2
+    [*] --> Inbound: social DM or comment (Sample Bistro, sample data)
+    Inbound --> Skipped: author is the business page (loop guard)
+    Inbound --> Skipped: already handled, or not a first-level comment (dedupe)
+    Inbound --> Classify: customer item
+    Classify --> Complaint: complaint keywords
+    Classify --> Dietary: allergy or dietary keywords
+    Classify --> Booking: reservation or catering keywords
+    Classify --> Question: question keywords
+    Classify --> Positive: positive keywords only
+    Classify --> Unknown: no match
+    Positive --> Gate
+    Complaint --> Escalate
+    Dietary --> Escalate
+    Booking --> Escalate
+    Question --> Escalate
+    Unknown --> Escalate
+    Escalate --> HumanTask: task for the manager and staff, plus internal notification
+    HumanTask --> Gate: neutral or apology copy only
+    state Gate <<choice>>
+    Gate --> Held: workflow is Draft (no send)
+    Gate --> Replied: workflow Published, 1 reply per item
+    Held --> [*]
+    Replied --> [*]
+    Skipped --> [*]
