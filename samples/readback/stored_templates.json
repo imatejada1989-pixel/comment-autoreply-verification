@@ -1,0 +1,111 @@
+{
+  "_note": "Fictional sample data. Simulated read-back of the reply templates stored as custom values for Sample Bistro.",
+  "location_id": "FAKE_LOCATION_ID_0000",
+  "custom_values": [
+    {
+      "type": "custom_value",
+      "id": "sample-cv-001",
+      "name": "SB AR C1",
+      "value": "Thank you! We're happy you enjoyed your visit to Sample Bistro.",
+      "live": false
+    },
+    {
+      "type": "custom_value",
+      "id": "sample-cv-002",
+      "name": "SB AR C2",
+      "value": "Thanks for the kind words. We hope to see you again soon.",
+      "live": false
+    },
+    {
+      "type": "custom_value",
+      "id": "sample-cv-003",
+      "name": "SB AR C3",
+      "value": "We appreciate you stopping by Sample Bistro. See you next time!",
+      "live": false
+    },
+    {
+      "type": "custom_value",
+      "id": "sample-cv-004",
+      "name": "SB AR C4",
+      "value": "Thank you for sharing this. We'll let the kitchen team know.",
+      "live": false
+    },
+    {
+      "type": "custom_value",
+      "id": "sample-cv-005",
+      "name": "SB AR C5",
+      "value": "Glad you liked it! Come back soon and bring a friend.",
+      "live": false
+    },
+    {
+      "type": "custom_value",
+      "id": "sample-cv-006",
+      "name": "SB AR C6",
+      "value": "Thanks for following along. We'd love to welcome you to our table.",
+      "live": false
+    },
+    {
+      "type": "custom_value",
+      "id": "sample-cv-007",
+      "name": "SB AR C7",
+      "value": "Thanks for your comment! Please send us a message and a member of our team will get back to you.",
+      "live": false
+    },
+    {
+      "type": "custom_value",
+      "id": "sample-cv-008",
+      "name": "SB AR C8",
+      "value": "We're sorry to hear this. Please send us a message so our manager can look into it personally.",
+      "live": false
+    },
+    {
+      "type": "custom_value",
+      "id": "sample-cv-009",
+      "name": "SB AR D1",
+      "value": "Hi, thanks for messaging Sample Bistro. We received your message and a member of our team will reply soon.",
+      "live": false
+    },
+    {
+      "type": "custom_value",
+      "id": "sample-cv-010",
+      "name": "SB AR D2",
+      "value": "Thank you for the kind words. It was a pleasure to have you at Sample Bistro, and we hope to see you again soon.",
+      "live": false
+    },
+    {
+      "type": "custom_value",
+      "id": "sample-cv-011",
+      "name": "SB AR D3",
+      "value": "We're glad you enjoyed your visit. You're welcome back anytime.",
+      "live": false
+    },
+    {
+      "type": "custom_value",
+      "id": "sample-cv-012",
+      "name": "SB AR D4",
+      "value": "Thank you for letting us know, and we're sorry your visit fell short. I've passed your message to our manager, who will contact you directly.",
+      "live": false
+    },
+    {
+      "type": "custom_value",
+      "id": "sample-cv-013",
+      "name": "SB AR D5",
+      "value": "Thanks for asking. For allergy and dietary questions, we want you to hear directly from our kitchen team, so a staff member will reply to you.",
+      "live": false
+    },
+    {
+      "type": "custom_value",
+      "id": "sample-cv-014",
+      "name": "SB AR D6",
+      "value": "Thanks for thinking of Sample Bistro. A team member will message you shortly to help with your reservation, catering or event request.",
+      "live": false
+    },
+    {
+      "type": "custom_value",
+      "id": "sample-cv-015",
+      "name": "SB AR D7",
+      "value": "Thanks for your message. We'll get back to you as soon as we can.",
+      "live": false
+    }
+  ]
+}
