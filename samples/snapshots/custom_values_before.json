@@ -1,0 +1,15 @@
+{
+  "_note": "Fictional sample data. Simulated before-and-after snapshots for Sample Bistro.",
+  "custom_values": [
+    {
+      "id": "sample-cv-e01",
+      "name": "Business Display Name",
+      "value": "Sample Bistro"
+    },
+    {
+      "id": "sample-cv-e02",
+      "name": "Brand Voice",
+      "value": "Warm, clear, short sentences"
+    }
+  ]
+}
