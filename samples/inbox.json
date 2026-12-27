@@ -1,0 +1,18 @@
+{
+  "_note": "Fictional sample data. Every comment, DM and commenter handle below is made up for Sample Bistro.",
+  "items": [
+    {"id": "s01", "kind": "comment", "platform": "instagram", "author": "sample_guest_01", "level": 1, "text": "The roasted vegetable bowl was delicious!"},
+    {"id": "s02", "kind": "comment", "platform": "facebook", "author": "sample_guest_02", "level": 1, "text": "Our soup arrived cold and the server was rude."},
+    {"id": "s03", "kind": "comment", "platform": "instagram", "author": "sample_guest_03", "level": 1, "text": "Does the pesto have nuts? My daughter is allergic."},
+    {"id": "s04", "kind": "dm", "platform": "instagram", "author": "sample_guest_04", "text": "Can I reserve a table for 6 on Friday?"},
+    {"id": "s05", "kind": "comment", "platform": "tiktok", "author": "sample_guest_05", "level": 1, "text": "What time do you open on Sunday?"},
+    {"id": "s06", "kind": "dm", "platform": "facebook", "author": "sample_guest_06", "text": "Loved the brunch, best pancakes in town"},
+    {"id": "s07", "kind": "comment", "platform": "instagram", "author": "sample_guest_07", "level": 1, "text": "ok"},
+    {"id": "s08", "kind": "comment", "platform": "instagram", "author": "samplebistro.example", "level": 1, "text": "Thanks for the kind words. We hope to see you again soon."},
+    {"id": "s01", "kind": "comment", "platform": "instagram", "author": "sample_guest_01", "level": 1, "text": "The roasted vegetable bowl was delicious!"},
+    {"id": "s09", "kind": "comment", "platform": "facebook", "author": "sample_guest_08", "level": 2, "text": "Agreed, great spot"},
+    {"id": "s10", "kind": "dm", "platform": "instagram", "author": "sample_guest_09", "text": "Do you have vegan options?"},
+    {"id": "s11", "kind": "comment", "platform": "tiktok", "author": "sample_guest_10", "level": 1, "text": "Amazing pasta, love this place"},
+    {"id": "s12", "kind": "dm", "platform": "facebook", "author": "sample_guest_11", "text": "We waited an hour for our food and nobody checked on us."}
+  ]
+}
