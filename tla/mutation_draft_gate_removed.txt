@@ -1,0 +1,65 @@
+TLC2 Version 2.19 of 08 August 2024 (rev: 5a47802)
+Warning: Please run the Java VM which executes TLC with a throughput optimized garbage collector by passing the "-XX:+UseParallelGC" property.
+(Use the -nowarning option to disable this warning.)
+Running breadth-first search Model-Checking with fp 17 and seed 1525112761084489714 with 4 workers on 8 cores with 3618MB heap and 64MB offheap memory [pid: 2960131] (Linux 6.12.115+ amd64, Eclipse Adoptium 21.0.13.1 x86_64, MSBDiskFPSet, DiskStateQueue).
+Parsing file mutation-copy/AutoReply.tla
+Parsing file <tmp>/Naturals.tla
+Parsing file <tmp>/FiniteSets.tla
+Parsing file <tmp>/Sequences.tla
+Semantic processing of module Naturals
+Semantic processing of module Sequences
+Semantic processing of module FiniteSets
+Semantic processing of module AutoReply
+Starting... (2026-12-27 10:09:24)
+Computing initial states...
+Computed 2 initial states...
+Computed 4 initial states...
+Computed 8 initial states...
+Computed 16 initial states...
+Computed 32 initial states...
+Computed 64 initial states...
+Computed 128 initial states...
+Computed 256 initial states...
+Computed 512 initial states...
+Computed 1024 initial states...
+Computed 2048 initial states...
+Computed 4096 initial states...
+Computed 8192 initial states...
+Computed 16384 initial states...
+Finished computing initial states: 27648 distinct states generated at 2026-12-27 10:09:25.
+Error: Invariant DraftSilent is violated.
+Error: The behavior up to this point is:
+State 1: <Initial predicate>
+/\ live = FALSE
+/\ replies = (m1 :> 0 @@ m2 :> 0 @@ m3 :> 0)
+/\ cls = (m1 :> "positive" @@ m2 :> "positive" @@ m3 :> "positive")
+/\ st = (m1 :> "inbound" @@ m2 :> "inbound" @@ m3 :> "inbound")
+/\ human = (m1 :> FALSE @@ m2 :> FALSE @@ m3 :> FALSE)
+/\ budget = 3
+/\ author = (m1 :> "customer" @@ m2 :> "customer" @@ m3 :> "customer")
+/\ kind = (m1 :> "dm" @@ m2 :> "dm" @@ m3 :> "comment")
+
+State 2: <Classify line 29, col 16 to line 31, col 79 of module AutoReply>
+/\ live = FALSE
+/\ replies = (m1 :> 0 @@ m2 :> 0 @@ m3 :> 0)
+/\ cls = (m1 :> "positive" @@ m2 :> "positive" @@ m3 :> "positive")
+/\ st = (m1 :> "classified" @@ m2 :> "inbound" @@ m3 :> "inbound")
+/\ human = (m1 :> FALSE @@ m2 :> FALSE @@ m3 :> FALSE)
+/\ budget = 3
+/\ author = (m1 :> "customer" @@ m2 :> "customer" @@ m3 :> "customer")
+/\ kind = (m1 :> "dm" @@ m2 :> "dm" @@ m3 :> "comment")
+
+State 3: <AutoReply line 33, col 17 to line 38, col 63 of module AutoReply>
+/\ live = FALSE
+/\ replies = (m1 :> 1 @@ m2 :> 0 @@ m3 :> 0)
+/\ cls = (m1 :> "positive" @@ m2 :> "positive" @@ m3 :> "positive")
+/\ st = (m1 :> "replied" @@ m2 :> "inbound" @@ m3 :> "inbound")
+/\ human = (m1 :> FALSE @@ m2 :> FALSE @@ m3 :> FALSE)
+/\ budget = 2
+/\ author = (m1 :> "customer" @@ m2 :> "customer" @@ m3 :> "customer")
+/\ kind = (m1 :> "dm" @@ m2 :> "dm" @@ m3 :> "comment")
+
+124425 states generated, 110597 distinct states found, 82941 states left on queue.
+The depth of the complete state graph search is 3.
+The average outdegree of the complete state graph is 3 (minimum is 3, the maximum 3 and the 95th percentile is 3).
+Finished in 01s at (2026-12-27 10:09:25)
