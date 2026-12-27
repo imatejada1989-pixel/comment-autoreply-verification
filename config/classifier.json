@@ -1,0 +1,129 @@
+{
+ "_note": "Deterministic routing for the fictional Sample Bistro. Order matters: first match wins. Anything that matches no positive keyword is not auto-thanked; it gets neutral copy plus a human task. Sample data.",
+ "order": [
+  "complaint",
+  "dietary",
+  "booking",
+  "question",
+  "positive"
+ ],
+ "complaint": [
+  "bad",
+  "terrible",
+  "worst",
+  "rude",
+  "cold food",
+  "sick",
+  "disappointed",
+  "refund",
+  "never again",
+  "awful",
+  "dirty",
+  "hair in",
+  "slow",
+  "waited",
+  "complaint",
+  "manager",
+  "overcharged",
+  "wrong order",
+  "not happy",
+  "horrible",
+  "not great",
+  "not good",
+  "no good",
+  "not fresh",
+  "food poisoning"
+ ],
+ "dietary": [
+  "allerg",
+  "nut",
+  "peanut",
+  "gluten",
+  "dairy",
+  "lactose",
+  "vegan",
+  "vegetarian",
+  "ingredient",
+  "diet",
+  "shellfish",
+  "sesame",
+  "egg"
+ ],
+ "booking": [
+  "reserv",
+  "table for",
+  "party of",
+  "book",
+  "catering",
+  "cater",
+  "event",
+  "private room",
+  "large order",
+  "group"
+ ],
+ "question": [
+  "?",
+  "how much",
+  "cost",
+  "hours",
+  "open",
+  "menu",
+  "deliver",
+  "parking",
+  "where"
+ ],
+ "positive": [
+  "delicious",
+  "amazing",
+  "love",
+  "loved",
+  "great",
+  "best",
+  "good",
+  "yummy",
+  "tasty",
+  "excellent",
+  "awesome",
+  "perfect",
+  "thank",
+  "wow",
+  "fire",
+  "\ud83d\udd25",
+  "\u2764",
+  "\ud83d\ude0d",
+  "\ud83d\udc4f",
+  "\ud83d\ude4c"
+ ],
+ "route": {
+  "complaint": {
+   "comment": "comment_escalate",
+   "dm": "dm_escalate_complaint",
+   "human": true
+  },
+  "dietary": {
+   "comment": "comment_neutral",
+   "dm": "dm_escalate_dietary",
+   "human": true
+  },
+  "booking": {
+   "comment": "comment_neutral",
+   "dm": "dm_escalate_booking",
+   "human": true
+  },
+  "question": {
+   "comment": "comment_neutral",
+   "dm": "dm_ack",
+   "human": true
+  },
+  "positive": {
+   "comment": "comment_positive",
+   "dm": "dm_positive",
+   "human": false
+  },
+  "none": {
+   "comment": "comment_neutral",
+   "dm": "dm_fallback",
+   "human": true
+  }
+ }
+}

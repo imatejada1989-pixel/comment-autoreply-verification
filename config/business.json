@@ -1,0 +1,13 @@
+{
+  "_note": "Fictional sample data. Sample Bistro, its handles, staff and location ID are made up.",
+  "business_name": "Sample Bistro",
+  "location_id": "FAKE_LOCATION_ID_0000",
+  "handles": {
+    "facebook": "Sample Bistro",
+    "instagram": "samplebistro.example",
+    "tiktok": "samplebistro.example"
+  },
+  "own_authors": ["Sample Bistro", "samplebistro.example"],
+  "escalation_assignees": ["Morgan Ellis (manager, fictional)", "Riley Park (staff, fictional)"],
+  "workflow_status": "draft"
+}

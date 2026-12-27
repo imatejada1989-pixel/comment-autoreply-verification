@@ -1,0 +1,36 @@
+{
+  "_note": "Fictional sample reply templates for Sample Bistro. Written for this sample project.",
+  "comment_positive": [
+    {"key": "SB AR C1", "text": "Thank you! We're happy you enjoyed your visit to Sample Bistro."},
+    {"key": "SB AR C2", "text": "Thanks for the kind words. We hope to see you again soon."},
+    {"key": "SB AR C3", "text": "We appreciate you stopping by Sample Bistro. See you next time!"},
+    {"key": "SB AR C4", "text": "Thank you for sharing this. We'll let the kitchen team know."},
+    {"key": "SB AR C5", "text": "Glad you liked it! Come back soon and bring a friend."},
+    {"key": "SB AR C6", "text": "Thanks for following along. We'd love to welcome you to our table."}
+  ],
+  "comment_neutral": [
+    {"key": "SB AR C7", "text": "Thanks for your comment! Please send us a message and a member of our team will get back to you."}
+  ],
+  "comment_escalate": [
+    {"key": "SB AR C8", "text": "We're sorry to hear this. Please send us a message so our manager can look into it personally."}
+  ],
+  "dm_ack": [
+    {"key": "SB AR D1", "text": "Hi, thanks for messaging Sample Bistro. We received your message and a member of our team will reply soon."}
+  ],
+  "dm_positive": [
+    {"key": "SB AR D2", "text": "Thank you for the kind words. It was a pleasure to have you at Sample Bistro, and we hope to see you again soon."},
+    {"key": "SB AR D3", "text": "We're glad you enjoyed your visit. You're welcome back anytime."}
+  ],
+  "dm_escalate_complaint": [
+    {"key": "SB AR D4", "text": "Thank you for letting us know, and we're sorry your visit fell short. I've passed your message to our manager, who will contact you directly."}
+  ],
+  "dm_escalate_dietary": [
+    {"key": "SB AR D5", "text": "Thanks for asking. For allergy and dietary questions, we want you to hear directly from our kitchen team, so a staff member will reply to you."}
+  ],
+  "dm_escalate_booking": [
+    {"key": "SB AR D6", "text": "Thanks for thinking of Sample Bistro. A team member will message you shortly to help with your reservation, catering or event request."}
+  ],
+  "dm_fallback": [
+    {"key": "SB AR D7", "text": "Thanks for your message. We'll get back to you as soon as we can."}
+  ]
+}
